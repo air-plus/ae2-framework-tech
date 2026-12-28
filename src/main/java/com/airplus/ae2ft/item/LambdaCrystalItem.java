@@ -15,7 +15,7 @@ public class LambdaCrystalItem extends Item {
     public void inventoryTick(ItemStack stack, Level level, Entity entity, int slotId, boolean isSelected) {
         super.inventoryTick(stack, level, entity, slotId, isSelected);
         if (!level.isClientSide && entity instanceof Player player && isSelected) {
-            player.setSecondsOnFire(1);
+            player.igniteForSeconds(1.0f);
         }
     }
 }

@@ -9,7 +9,7 @@ import com.airplus.ae2ft.item.LambdaCrystalItem;
 public final class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(AE2FrameworkTech.MODID);
 
-    public static final DeferredItem<Item> LAMBDA_CRYSTAL = ITEMS.register(
+    public static final DeferredItem<Item> LAMBDA_CRYSTAL = ITEMS.registerItem(
         "lambda_crystal", LambdaCrystalItem::new, new Item.Properties()
     );
 }

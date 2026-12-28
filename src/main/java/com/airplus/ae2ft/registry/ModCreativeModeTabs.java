@@ -6,7 +6,6 @@ import net.minecraft.core.registries.Registries;
 import com.airplus.ae2ft.AE2FrameworkTech;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.minecraft.network.chat.Component;
-import com.airplus.ae2ft.item.ModItems;
 
 public final class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
