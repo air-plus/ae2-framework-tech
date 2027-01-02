@@ -1,5 +1,8 @@
 {
   "itemGroup.ae2ft.main": "AE2：Framework Tech",
 
-  "item.ae2ft.lambda_crystal": "Lambda crystal"
+  "item.ae2ft.lambda_crystal": "Lambda crystal",
+  "item.ae2ft.lambda_crystal_dust": "Lambda crystal dust",
+
+  "block.ae2ft.extended_pattern_provider": "ME Extended pattern provider"
 }

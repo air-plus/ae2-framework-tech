@@ -12,4 +12,8 @@ public final class ModItems {
     public static final DeferredItem<Item> LAMBDA_CRYSTAL = ITEMS.registerItem(
         "lambda_crystal", LambdaCrystalItem::new, new Item.Properties()
     );
+
+    public static final DeferredItem<Item> LAMBDA_CRYSTAL_DUST = ITEMS.registerSimpleItem(
+        "lambda_crystal_dust", new Item.Properties()
+    );
 }

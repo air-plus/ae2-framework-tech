@@ -5,16 +5,20 @@ import com.airplus.ae2ft.AE2FrameworkTech;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 import net.minecraft.data.DataProvider;
-import com.airplus.ae2ft.datagen.recipes.ModRecipeProvider;
+import com.airplus.ae2ft.datagen.recipes.ModShapedRecipeProvider;
+import com.airplus.ae2ft.datagen.recipes.ModShapelessRecipeProvider;
+import com.airplus.ae2ft.datagen.recipes.ModTransformRecipeProvider;
 
 @EventBusSubscriber(modid = AE2FrameworkTech.MODID)
 public class DataGenerators {
     @SubscribeEvent
     public static void gatherData(GatherDataEvent event) {
-        event.getGenerator().addProvider(
-            event.includeServer(),
-            (DataProvider.Factory<ModRecipeProvider>) output ->
-                new ModRecipeProvider(output, event.getLookupProvider())
-        );
+        DataGenerator generator = event.getGenerator();
+        PackOutput packOutput = generator.getPackOutput();
+        CompletableFuture<HolderLookup.Provider> lookupProvider = event.getLookupProvider();
+
+        generator.addProvider(event.includeServer(), new ModShapedRecipeProvider(packOutput, lookupProvider));
+        generator.addProvider(event.includeServer(), new ModShapelessRecipeProvider(packOutput, lookupProvider));
+        generator.addProvider(event.includeServer(), new ModTransformRecipeProvider(packOutput, lookupProvider));
     }
 }

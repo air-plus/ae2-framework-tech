@@ -1,5 +1,8 @@
 {
   "itemGroup.ae2ft.main": "AE2：框架科技",
 
-  "item.ae2ft.lambda_crystal": "拉姆达水晶"
+  "item.ae2ft.lambda_crystal": "拉姆达水晶",
+  "item.ae2ft.lambda_crystal_dust": "拉姆达水晶粉",
+
+  "block.ae2ft.extended_pattern_provider": "ME 扩展样板供应器"
 }

@@ -17,6 +17,7 @@ public final class ModCreativeModeTabs {
             .icon(() -> ModItems.LAMBDA_CRYSTAL.get().getDefaultInstance())
             .displayItems((parameters, output) -> {
                 output.accept(ModItems.LAMBDA_CRYSTAL);
+                output.accept(ModBlocks.EXTENDED_PATTERN_PROVIDER);
             })
             .build()
         );
