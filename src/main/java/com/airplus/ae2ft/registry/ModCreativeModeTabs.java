@@ -16,8 +16,12 @@ public final class ModCreativeModeTabs {
             .title(Component.translatable("itemGroup.ae2ft.main"))
             .icon(() -> ModItems.LAMBDA_CRYSTAL.get().getDefaultInstance())
             .displayItems((parameters, output) -> {
-                output.accept(ModItems.LAMBDA_CRYSTAL);
+                // 方块
                 output.accept(ModBlocks.EXTENDED_PATTERN_PROVIDER);
+
+                // 物品
+                output.accept(ModItems.LAMBDA_CRYSTAL);
+                output.accept(ModItems.LAMBDA_CRYSTAL_DUST);
             })
             .build()
         );

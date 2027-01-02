@@ -32,10 +32,12 @@ public class AE2FTRecipeProvider extends RecipeProvider {
             .pattern("AAA")
             .define('A', ModItems.LAMBDA_CRYSTAL)
             .define('B', AEBlocks.PATTERN_PROVIDER.asItem())
+            .unlockedBy("has_lambda_crystal", has(ModItems.LAMBDA_CRYSTAL))
             .save(recipeOutput, ResourceLocation.fromNamespaceAndPath("ae2ft", "crafting/extended_pattern_provider"));
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.LAMBDA_CRYSTAL_DUST, 2)
             .requires(ModItems.LAMBDA_CRYSTAL, 1)
+            .unlockedBy("has_lambda_crystal", has(ModItems.LAMBDA_CRYSTAL))
             .save(recipeOutput, ResourceLocation.fromNamespaceAndPath("ae2ft", "crafting/lambda_crystal_dust"));
 
         TransformRecipeBuilder.transform(
