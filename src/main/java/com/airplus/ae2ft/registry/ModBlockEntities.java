@@ -16,7 +16,7 @@ public class ModBlockEntities {
             "extended_pattern_provider",
             () -> BlockEntityType.Builder.of(
                 ExtendedPatternProviderBlockEntity::new,
-                ModBlocks.EXTENDED_PATTERN_PROVIDER
+                ModBlocks.EXTENDED_PATTERN_PROVIDER.get()
             )
             .build(null)
         );
