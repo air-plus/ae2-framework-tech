@@ -8,9 +8,6 @@ import net.minecraft.data.DataProvider;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.minecraft.core.HolderLookup;
-import com.airplus.ae2ft.datagen.recipes.ModShapedRecipeProvider;
-import com.airplus.ae2ft.datagen.recipes.ModShapelessRecipeProvider;
-import com.airplus.ae2ft.datagen.recipes.ModTransformRecipeProvider;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -22,8 +19,6 @@ public class DataGenerators {
         PackOutput packOutput = generator.getPackOutput();
         CompletableFuture<HolderLookup.Provider> lookupProvider = event.getLookupProvider();
 
-        generator.addProvider(event.includeServer(), new ModShapedRecipeProvider(packOutput, lookupProvider));
-        generator.addProvider(event.includeServer(), new ModShapelessRecipeProvider(packOutput, lookupProvider));
-        generator.addProvider(event.includeServer(), new ModTransformRecipeProvider(packOutput, lookupProvider));
+        generator.addProvider(event.includeServer(), new AE2FTRecipeProvider(packOutput, lookupProvider));
     }
 }
