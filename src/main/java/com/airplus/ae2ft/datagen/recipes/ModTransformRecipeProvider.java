@@ -12,12 +12,19 @@ import net.minecraft.world.item.Items;
 import net.minecraft.core.HolderLookup;
 import com.airplus.ae2ft.registry.ModItems;
 
+import org.jetbrains.annotations.NotNull;
+
 import java.util.function.Consumer;
 import java.util.concurrent.CompletableFuture;
 
 public class ModTransformRecipeProvider extends RecipeProvider {
     public ModTransformRecipeProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
         super(output, registries);
+    }
+
+    @Override
+    public @NotNull String getName() {
+        return "AE2FT Shapeless Recipes";
     }
 
     @Override
