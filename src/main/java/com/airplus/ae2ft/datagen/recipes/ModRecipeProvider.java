@@ -7,7 +7,7 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.level.material.Fluids;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.core.HolderLookup;
 import net.neoforged.neoforge.common.conditions.IConditionBuilder;
@@ -28,7 +28,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 ResourceLocation.fromNamespaceAndPath("ae2ft", "fluix_to_lambda_in_water"),
                 ModItems.LAMBDA_CRYSTAL,
                 2,
-                TransformCircumstance.fluid(Fluids.WATER),
+                TransformCircumstance.fluid(FluidTags.WATER),
                 AEItems.FLUIX_CRYSTAL,
                 Items.REDSTONE
         );
