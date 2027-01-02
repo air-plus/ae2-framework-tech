@@ -1,6 +1,6 @@
 package com.airplus.ae2ft.datagen.recipes;
 
-import appeng.core.definitions.AEItems;
+import appeng.core.definitions.AEBlocks;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.RecipeCategory;
@@ -8,6 +8,7 @@ import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.data.PackOutput;
 import net.minecraft.core.HolderLookup;
 import com.airplus.ae2ft.registry.ModItems;
+import com.airplus.ae2ft.registry.ModBlocks;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -18,12 +19,12 @@ public class ModShapedRecipeProvider extends RecipeProvider {
 
     @Override
     protected void buildRecipes(RecipeOutput recipeOutput) {
-        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.EXTENDED_PATTERN_PROVIDER)
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.EXTENDED_PATTERN_PROVIDER.asItem())
             .pattern("AAA")
             .pattern("ABA")
             .pattern("AAA")
             .define('A', ModItems.LAMBDA_CRYSTAL)
-            .define('B', AEItems.PATTERN_PROVIDER)
+            .define('B', AEBlocks.PATTERN_PROVIDER.asItem())
             .save(recipeOutput, "crafting/extended_pattern_provider");
     }
 }

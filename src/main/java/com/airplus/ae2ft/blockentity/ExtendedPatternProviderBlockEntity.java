@@ -6,6 +6,6 @@ import net.minecraft.world.level.block.state.BlockState;
 
 public class ExtendedPatternProviderBlockEntity extends PatternProviderBlockEntity {
     public ExtendedPatternProviderBlockEntity(BlockPos pos, BlockState state) {
-        super(ModBlockEntities.EXTENDED_PATTERN_PROVIDER, pos, state);
+        super(ModBlockEntities.EXTENDED_PATTERN_PROVIDER.get(), pos, state);
     }
 }

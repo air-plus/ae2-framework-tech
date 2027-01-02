@@ -7,6 +7,6 @@ import appeng.block.crafting.PatternProviderBlock;
 public class ExtendedPatternProviderBlock<T extends ExtendedPatternProviderBlockEntity> extends AEBaseEntityBlock<T> {
     public ExtendedPatternProviderBlock() {
         super(metalProps().forceSolidOn());
-        registerDefaultState(defaultBlockState().setValue(PatternProviderBlock.PUSH_DIRECTION, PushDirection.ALL));
+        registerDefaultState(defaultBlockState().setValue(PatternProviderBlock.PUSH_DIRECTION, PatternProviderBlock.PushDirection.ALL));
     }
 }
